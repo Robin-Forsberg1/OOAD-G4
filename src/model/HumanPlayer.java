@@ -4,8 +4,13 @@ public class HumanPlayer extends Player{
 
     private int balance;
 
+    public HumanPlayer(String name, int balance) {
+        super(name);
+        this.balance = balance;
+    }
+
     public int getBalance(){
-        return balance
+        return balance;
     }
 
     public void addBalance(int amount) {
@@ -26,7 +31,7 @@ public class HumanPlayer extends Player{
             );
         }
 
-            balance -= amount;
+        balance -= amount;
     }
 
     public boolean hasEnoughBalance(int amount) {
